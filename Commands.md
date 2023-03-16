@@ -1,5 +1,3 @@
-# Commands
-
 This section will explain about which type of commands exists, and what each commands does. In PackPack's command, they can be restricted by roles or can have cooldown as well.
 
 ***
