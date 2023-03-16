@@ -28,5 +28,29 @@ Similarly like Timed Constraint Command, it has cooldown, but this cooldown is g
 
 ***
 
+## Level
+
+There are 4 types of level in this bot. Basically, it's some sort of rank for using commands. Users are required to satisfy condition (i.e. having role) to use them.
+
+### None
+
+Users aren't required to have roles to use these commands. Some basic commands such as `p!help`, which unlikely give any impact on bot's performance have this level.
+
+### Member
+
+Users must have role that is tagged as `Member` (This doesn't mean role's name must be `Member`). This gives concept that users are gated behind the role, making moderator able to perform giving permission to use most of commands to specific users or not. A lot of commands have this level, so you can assume that users who don't have `Member` can't use almost all commands. Of course, if moderator doesn't assign `Member` to the bot, anyone can use these commands
+
+### Moderator
+
+Users must have role that is tagged as `Moderator`. Commands which have this role level must not be able to be used by normal users. Usually commands that touches server's preferences, or bot's behavior for that server have this level
+
+### Trusted
+
+The commands which have this level may go under very heavy process, or require users to have deep knowledge on Battle Cat's data. These commands are allowed only for users who are acknowledged by [Developer of bot](https://github.com/battlecatsultimate/PackPack/blob/main/Privacy%20Policy.md#terminology).
+
+### Developer
+
+These commands are usually unknown because they aren't listed in `p!help` command. They touch bot's stored data, or behavior which can affect all the servers that bot is in. Anyone other than developer can't use these commands.
+
 ## List of Commands
 
