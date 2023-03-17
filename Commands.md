@@ -50,5 +50,13 @@ The commands which have this level may go under very heavy process, or require u
 
 These commands are usually unknown because they aren't listed in `p!help` command. They touch bot's stored data, or behavior which can affect all the servers that bot is in. Anyone other than developer can't use these commands.
 
+***
+
+## Direct Message
+
+Bot allows users to use commands via direct messages. But not all commands are allowed, especially for commands which touches server's preferences, or bot's behavior in the server. Bot will detect server-only commands still, but it will deny to perform, and tell you to use them in the servers.
+
+***
+
 ## List of Commands
 
