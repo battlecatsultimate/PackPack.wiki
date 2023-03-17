@@ -1,0 +1,1 @@
+[Privacy Policy](https://github.com/battlecatsultimate/PackPack/blob/main/Privacy%20Policy.md)
