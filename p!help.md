@@ -1,5 +1,5 @@
-Type : [Normal Commands](https://github.com/battlecatsultimate/PackPack/wiki/Commands#normal-commands)<br/>
-Level : [None](https://github.com/battlecatsultimate/PackPack/wiki/Commands#none)
+Type : [Normal Commands](https://github.com/battlecatsultimate/PackPack/wiki/Commands#normal-commands)<br>
+Level : [None](https://github.com/battlecatsultimate/PackPack/wiki/Commands#none)<br>
 DM : Allowed
 
 ***
