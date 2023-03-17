@@ -1,11 +1,11 @@
 🏠 [Home](https://github.com/battlecatsultimate/PackPack/wiki)
 <details>
-  <summary> 🎛️ <a href="../Commands">Commands</a></summary>
+  <summary> 🎛️ <a href="./Commands">Commands</a></summary>
   
   <details>
-    <summary>&ensp; 🌐 <a href="../General-Commands">General Commands</a></summary>
-    &emsp;&ensp;∘&ensp;<a href="../p!config">p!config</a><br>
-    &emsp;&ensp;∘&ensp;<a href="../p!help">p!help</a><br>
-    &emsp;&ensp;∘&ensp;<a href="../p!locale">p!locale</a>
+    <summary>&ensp; 🌐 <a href="./General-Commands">General Commands</a></summary>
+    &emsp;&ensp;∘&ensp;<a href="./p!config">p!config</a><br>
+    &emsp;&ensp;∘&ensp;<a href="./p!help">p!help</a><br>
+    &emsp;&ensp;∘&ensp;<a href="./p!locale">p!locale</a>
   </details>
 </details>
