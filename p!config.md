@@ -1,6 +1,6 @@
-Type: [Constraint Command](https://github.com/battlecatsultimate/PackPack/wiki/Commands#constraint-commands)<br>
-Level: [Member](https://github.com/battlecatsultimate/PackPack/wiki/Commands#member)<br>
-DM: Allowed
+Type : [Constraint Command](https://github.com/battlecatsultimate/PackPack/wiki/Commands#constraint-commands)<br>
+Level : [Member](https://github.com/battlecatsultimate/PackPack/wiki/Commands#member)<br>
+DM : Allowed
 
 ***
 
