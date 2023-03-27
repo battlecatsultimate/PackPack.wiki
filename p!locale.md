@@ -10,7 +10,7 @@ DM : Allowed
 
 ## Parameter
 
-Language [Required] : Language to be set. Below are possible languages.
+`Language [Required]` : Language to be set. Below are possible languages.
 
 ```md
 0 = Auto
