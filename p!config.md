@@ -20,7 +20,8 @@ You can click `Previous Page`, or `Next Page` button to switch configuration typ
 
 - Language
 
-Bot supports multilingual feature. You can make bot display texts with other language than English, such as Japanese, Taiwanese (Traditional Chinese), Korean, etc. Default setting is `Auto`, making you follow server's language preference. If you use commands via direct message, and if your language setting is `Auto`, bot will answer you with English.
+Bot supports multilingual feature. You can make bot display texts with other language than English, such as Japanese, Taiwanese (Traditional Chinese), Korean, etc. Default setting is `Auto`, making you follow server's language preference. If you use commands via direct message, and if your language setting is `Auto`, bot will answer you with English. You can also set language via [p!locale](./p!locale) command.
+
 - Default Level
 
 For `p!formstat` command, bot will always set level as 30, which is normal maximum level for most of units. You can make bot set other levels than 30. Range is from 1 to 50. If unit can't have more levels than your preference, bot will automatically set level to max level of that unit. If unit has basic type, bot will try to set level as 20+90 level always. Default setting is `30`.
