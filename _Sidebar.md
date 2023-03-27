@@ -5,6 +5,7 @@
   <details>
     <summary>&ensp; 🌐 <a href="./General-Commands">General Commands</a></summary>
     &emsp;&ensp;∘&ensp;<a href="./p!config">p!config</a><br>
+    &emsp;&ensp;∘&ensp;<a href="./p!donate">p!donate</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!help">p!help</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!locale">p!locale</a>
   </details>
