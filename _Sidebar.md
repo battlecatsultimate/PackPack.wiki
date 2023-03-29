@@ -7,8 +7,8 @@
     &emsp;&ensp;∘&ensp;<a href="./p!config">p!config</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!donate">p!donate</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!help">p!help</a><br>
-    &emsp;&ensp;∘&ensp;<a href="./p!locale">p!locale</a>
-    &emsp;&ensp;∘&ensp;<a href="./p!optout">p!optout</a>
+    &emsp;&ensp;∘&ensp;<a href="./p!locale">p!locale</a><br>
+    &emsp;&ensp;∘&ensp;<a href="./p!optout">p!optout</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!prefix">p!prefix</a>
   </details>
 </details>
