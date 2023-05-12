@@ -6,7 +6,7 @@
 
 | 🌐 언어 |
 | :---: |  
-| [🇺🇸 English ](https://github.com/battlecatsultimate/PackPack/blob/main/Change%20Log/en/Update%20Log%200.md) |
+| [🇺🇸 English ](./Change-Log-%230) |
 
 </div>
 
