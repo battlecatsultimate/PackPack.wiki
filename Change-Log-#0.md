@@ -131,7 +131,7 @@ can use customized treasure in DM of the bot, so keep in mind this.**
 
 ## Improvement of `p!config`
 
-<div align="true">
+<div align="center">
 
 | <image src="https://cdn.discordapp.com/attachments/642008685199228946/1106410285834719313/image.png"> |
 |:-----------------------------------------------------------------------------------------------------:|
