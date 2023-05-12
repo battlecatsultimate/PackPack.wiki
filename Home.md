@@ -5,7 +5,7 @@
 
 Welcome to PackPack Discord Bot Wiki. This wiki will explain detailed information about commands, and how to setup the bot in your server.
 
-***
+---
 
 # What is PackPack?
 
@@ -13,7 +13,4 @@ PackPack is a Discord Bot that offers information about game called Battle Cats.
 
 ---
 
-# Change Log
-
-- [Change Log #0]()
-
+## [Change Log]()
