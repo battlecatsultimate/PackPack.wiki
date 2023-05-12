@@ -1,13 +1,13 @@
-# Welcome!
+# 환영합니다!
 <p align="center">
   <img src="https://user-images.githubusercontent.com/49793724/225477430-374964b7-7c6f-4760-a9f9-98ebe5ef9729.png" height=25% width=25%/>
 </p>
 
-Welcome to PackPack Discord Bot Wiki. This wiki will explain detailed information about commands, and how to setup the bot in your server.
+PackPack 디스코드 봇 위키에 오신걸 환영합니다. 해당 위키는 봇의 명령어, 봇을 서버에 초대하는 방법 등 여러가지 정보를 포함합니다.
 
 ***
 
-# What is PackPack?
+# PackPack은 어떤 봇인가요?
 
-PackPack is a Discord Bot that offers information about game called Battle Cats. For example, you can see unit's stat such as HP, Attack damage, etc. It also supports feature of viewing animation of unit or enemy, and generating image of them, and many other features!
+PackPack은 `냥코 대전쟁`이라는 게임에 관련된 정보를 제공하는 디스코드 봇입니다. 예를들어, 유닛의 체력이나 공격력 같은 스탯 정보를 검색해보실 수 있습니다. 그 외에도 유닛이나 적의 애니메이션, 이미지를 보는 등 여러가지 기능을 가지고 있습니다!
 
