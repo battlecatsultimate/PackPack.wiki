@@ -2,7 +2,7 @@
 
 | 🌐 Language |
 | :---: |  
-| [🇰🇷 한국어](./Update%20Log%200-ko-KR) |
+| [🇰🇷 한국어](./Change-Log-%230-ko-KR) |
 
 </div>
 
