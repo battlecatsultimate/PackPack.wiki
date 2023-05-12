@@ -6,7 +6,7 @@
 
 | 🌐 언어 |
 | :---: |  
-| [🇺🇸 English ](./Update-Log%200) |
+| [🇺🇸 English ](./Change-Log-%230) |
 
 </div>
 
