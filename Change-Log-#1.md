@@ -1,5 +1,13 @@
 # Change Log #1
 
+<div align="right">
+
+| 🌐 Language |
+| :---: |  
+| [🇰🇷 한국어](./Change-Log-%231-ko-KR) |
+
+</div>
+
 ## 12.3 Language Data
 
 Now bot will be able to search BC data with global 12.3 version's names.
