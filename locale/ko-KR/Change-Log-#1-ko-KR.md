@@ -1,4 +1,4 @@
-# Change Log #1
+# 체인지 로그 #1
 
 <div align="right">
 
@@ -8,161 +8,161 @@
 
 </div>
 
-## 12.3 Language Data
+## 12.3 언어 데이터
 
-Now bot will be able to search BC data with global 12.3 version's names.
+이제 봇이 12.3 모든 버전의 이름으로 데이터 검색이 가능해졌습니다.
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109828884649754654/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109856446859985026/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                     Unit stat with 12.3 data                                        |
+|                                     12.3 이름을 가진 유닛 스탯                                        |
 
 </div>
 
-## `p!idset` Command Rework
+## `p!idset` 명령어 재작업
 
-Until now, `p!idset` required moderators to pass several arguments such as `-me`, `-m`, etc. to assign role data into the bot. Since some of commands require users to have specific roles to work, moderators need to assign proper roles to the bot. This doesn't mean that bot will touch Discord's roles or channels, it's just that moderators tell the bot which role it should recognize as `Moderator`, `Member`, etc.
+지금 까지 `p!idset` 명령어는 서버 관리자에게 봇에 역할들을 등록하기 위해 `-me` 나 `-m` 등의 인자로 역할 데이터를 넘겨주도록 요구해왔습니다. 일부 명령어는 특정 역할을 가진 유저들에게만 작동하기 때문에 서버 관리자들은 제대로 된 역할을 봇에게 부여해야 합니다. 이는 봇이 디스코드에 저장되어 있는 역할이나 채널 자체를 건드린다는 뜻은 아니며 봇이 특정 역할을 `서버 관리자`나 `맴버`로써 인식할 수 있도록 봇에게 알려주는 명령어입니다
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109830424764612639/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109857119370485810/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                          Improved `p!idset` command                                 |
+|                                            개선된 `p!idset` 명령어                                   |
 
 </div>
 
-However, due to command's complexity, most of moderators didn't know how to use this command, and they just used `PackPackMod` role, which is created by the bot as a temporary `Moderator` role (Basically, moderators need to assign said role to themselves to use bot's moderator-only command). To solve problem, I made the command more straight-forward, and easier to use by using Discord components feature.
+하지만, 명령어의 복잡성으로 인해, 서버 관리자들이 제대로 역할을 설정하지 못한 채로, 봇이 초대되면서 일시적으로 만드는 역할인 `PackPackMod` 역할을 대신 사용해오는 경우가 생겼습니다 (봇의 서버 관리자 전용 명령어를 사용하기 위해서는 이 일시적으로 생성된 역할을 서버 관리자 스스로에게 부여해야 합니다). 이런 문제를 해결하기 위해서 `p!idset` 명령어를 보다 직관적이고 사용하기 쉽도록 개선하였습니다.
 
- - [Moderator](https://github.com/battlecatsultimate/PackPack/wiki/Commands#moderator) Role
+ - [서버관리자](https://github.com/battlecatsultimate/PackPack/wiki/Commands#moderator) 역할
 
-Moderator role allows users to use moderator-only commands such as `p!idset` itself, or any other commands. At first, since the bot can't figure out which role is moderator role in the server, it creates `PackPackMod` role as temporary moderator role (This is why bot requires `Role Manage` permission when being invited to the server). Since moderator would have permission to manage the roles, they will be able to assign temporarily created role to themselves. This is important because if moderators don't assign said role to themselves, they won't be able to call moderator-only commands, or especially `p!idset` command.
+서버 관리자 역할은 `p!idset` 자기 자신이나 다른 서버 관리자 전용 명령어들을 사용할 수 있도록 허용합니다. 처음에는 봇이 스스로 어떤 역할이 정확히 서버 관리자 역할인지 구분할 수 있는 능력이 없으므로 `PackPackMod` 라는 역할을 생성하고 이 역할을 서버 관리자 역할로 인식합니다 (이 이유로 봇이 초대될 때 `역할 관리` 권한을 요구합니다). 보통 서버 관리자들이라면 역할을 관리할 수 있는 권한이 있을 것이므로 스스로에게 이 `PackPackMod` 역할을 부여할 수 있을겁니다. 역할을 부여하지 않을 경우 서버 관리자들은 봇의 서버 관리자 전용 명령어, 특히 `p!idset` 명령어를 사용할 수 없게 되기 때문에 이 역할을 부여하는건 중요합니다.
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109831589027926166/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109857119613747241/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                    Moderator role selection                                         |
+|                                       서버 관리자 역할 선택                                           |
 
 </div>
 
-Moderators must select only one role, and this select menu can't be empty because there must be assigned moderator role, or bot won't work properly (If moderators remove assigned role itself via Discord, bot will create `PackPackMod` role again). This way, they can assign proper and real moderator role to the bot.
+서버 관리자 역할은 오로지 하나의 역할만을 허용하며 등록되어 있는 역할을 변경만 가능하고 해제할 수는 없습니다 (만약 디스코드 역할 관리 기능을 통해 등록되어 있는 역할 자체를 강제적으로 삭제할 경우, 봇이 다시 `PackPackMod` 역할을 생성하게 됩니다). 이 방법으로 제대로된 서버 관리자 역할을 봇에게 등록할 수 있습니다.
 
- - [Member](https://github.com/battlecatsultimate/PackPack/wiki/Commands#member) role
+ - [맴버](https://github.com/battlecatsultimate/PackPack/wiki/Commands#member) 역할
 
-Member role is another role-level used by a lot of commands such as `p!formstat`, and so on. Moderators really don't need to assign member roles to the bot because it will recognize everyone in the server as member except bot. But if moderators don't want to allow everyone to use this bot's commands, they can assign member role to the bot
+맴버 역할은 `p!formstat` 등과 같이 여러 명령어에 사용되고 있는 역할 레벨 입니다. 만약 등록된 맴버 역할이 없으면 봇이 다른 봇들을 제외한 모든 유저들을 맴버로 인식하기 때문에 서버 관리자들이 필요성을 느끼지 않는다면 굳이 맴버 역할을 등록할 필요는 없습니다. 하지만 서버 관리자들이 특정한 역할을 가진 유저들만 대부분의 명령어를 사용할 수 있도록 만들고 싶다면 해당 역할을 맴버 역할로 등록할 수 있습니다
 
- - Booster role
+ - 부스터 역할
 
-Booster role is server booster's role. It doesn't really need to be server's booster role, and it can be any roles technically. You can unregister assigned booster role by selecting nothing in the list. This will be used for commands such as `p!boosteremoji`, `p!boosterrole`, `p!boosterpin`, etc.
+부스터 역할은 서버 부스터 역할을 의미합니다. 물론 무조건 서버 부스터 역할이여야만 하는 것은 아니며 상황에 따라서 어느 역할이든 등록할 수 있습니다. 선택 리스트에서 아무 역할도 선택하지 않아서 등록되어 있는 부스터 역할을 해제할 수 있습니다. 이 역할은 `p!boosteremoji`, `p!boosterrole`, `p!boosterpin`, 등의 명령어에 사용됩니다
 
- - Custom role
+ - 커스텀 역할
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109836777830748260/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109857119848636476/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                      Custom role managing page                                      |
+|                                        커스텀 역할 관리 페이지                                        |
 
 </div>
 
-Moderators may want to assign any other role into the bot for limiting the channels, etc. In this case, they can create their own custom role in the bot. Click `Click to assign custom role` button to create custom role, and modal panel will appear. 
+서버 관리자들은 특정 역할을 가질 경우 특정한 채널에서 명령어를 사용할 수 있게 만드는 등 커스텀으로 역할을 등록하고 싶을 수 있습니다. 이런 경우를 위해, 서버 관리자들은 서버 고유의 커스텀 역할을 봇에 등록할 수 있습니다. `커스텀 역할 등록` 버튼을 틀릭하여 커스텀 역할을 등록할 수 있으며, 클릭 시 등록 패널이 나옵니다. 
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109837122342490202/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109857120096092290/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                    Custom role assignment modal                                     |
+|                                        커스텀 역할 등록 패널                                          |
 
 </div>
 
-You can type name and role ID (numeric one). Due to Discord's lack of support for modal, I couldn't put role select menu into the modal, so moderators need to copy role's ID manually. This is planned to be improved once Discord supports more fluent modal.
+이름과 역할 ID (숫자)를 적을 수 있는데 디스코드가 패널에 역할 리스트를 넣을 수 있도록 허용하지 않았기 때문에 서버 관리자들은 직접 역할 ID를 복사해야 합니다. 이는 디스코드가 추후에 패널을 더 유동적으로 사용할 수 있도록 개선하면 해결될 계획입니다.
 
 <div align="center">
 
-https://github.com/battlecatsultimate/PackPack/assets/49793724/703a5cab-ba7e-47de-a9cd-1e5cfee020c8
+https://github.com/battlecatsultimate/PackPack/assets/49793724/62141443-d916-4377-ab6c-2a5e84c1827c
 
-Creating custom role
+커스텀 역할 등록
 
 </div>
 
-Once moderators provide name of custom role (Name doesn't need to be same with role's name), and ID, the bot will check data thoroughly and assign custom role to itself. 
+서버 관리자가 이름과 역할 ID를 봇에게 제공하면 봇이 데이터를 철저히 검토한 뒤 커스텀 역할로 등록하게 됩니다 (이 때, 이름은 굳이 역할 이름과 같을 필요는 없습니다). 
 
 <div align="center">
 
-https://github.com/battlecatsultimate/PackPack/assets/49793724/dabbc9eb-7d5f-48d8-91d6-8bcf5769d18d
+https://github.com/battlecatsultimate/PackPack/assets/49793724/d5550661-aa44-4066-84d7-a82299feaffc
 
-Custom role removal
+커스텀 역할 제거
 
 </div>
 
-If moderators want to unregister assigned custom role from the bot, they can use select menu below. Due to limit of Discord's select menu, custom role can be created only up to 25.
+만약 서버 관리자가 등록되어 있는 커스텀 역할을 제거 하고 싶다면, 아래의 선택 메뉴를 이용하여 제거하고픈 커스텀 역할을 선택하여 등록을 해제할 수 있습니다. 디스코드 선택 메뉴의 제한으로 커스텀 역할은 최대 25개까지만 등록이 가능합니다.
 
-## `p!boosterpin` Command
+## `p!boosterpin` 명령어
 
-In the case when moderators want to allow boosters to pin/unpin messages, they need to give `Message Manage` permission to boosters. However, this permission also allows not only pin/unpin, but also removal of messages which can be abused easily. To solve such problem, I added command that checks whether this user is booster or not, and pin/unpin message for them. Also, bot has capability to allow pin/unpin only in specific channels (up to 25 channels). Also moderators need to assign booster role via `p!idset` command to make this command work. **`p!bp` is alias of this command.**
+서버 관리자가 서버 부스터들에게 메세지를 고정하거나 고정 해제할 수 있는 권한을 주고 싶은 경우, `메세지 관리` 권한을 서버 부스터들에게 부여해야 합니다. 하지만 이 권한은 메세지 고정 권한 뿐만 아니라 메세지 제거 등의 권한도 부여하기 때문에 쉽게 악용될 수 있습니다. 이런 문제를 해결하기 위해 봇이 유저가 부스터인지 아닌지 확인하고 메세지를 대신 고정해주도록 만들었습니다. 또한 부스터가 특정된 채널에서만 메세지 고정 기능을 사용할 수 있도록 제한할 수도 있습니다 (최대 25개 채널까지). 이 때 서버 관리자들은 `p!idset` 명령어를 통해 부스터 역할을 지정해 줘야만 작동하게 됩니다. **`p!bp` 또한 유효한 명령어 입니다.**
 
-### Configuring booster pin permission
+### 서버 부스터 고정 권한 설정
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109846974204739725/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109857562570006599/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                       Booster pin allow config                                      | 
+|                                          서버 부스터 권한 설정                                        | 
 
 </div>
 
-Moderators can allow boosters to pin/unpin message via `p!serverconfig` command. Once it's turned on, boosters can use pin/unpin message permission in any channels. To make them able to pin/unpin messages only in limited channels, moderators have to select channels in select menu below
+서버 관리자들은 서버 부스터들이 메세지 고정 권한 기능 사용 여부를 `p!serverconfig` 명령어를 통해서 조정할 수 있습니다. 이 기능이 켜지면 서버 부스터들은 모든 채널에서 고정 기능을 사용할 수 있게 됩니다. 고정 기능을 사용할 수 있는 채널을 제한하기 위해서는 서버 관리자들은 아래의 채널 선택 메뉴를 이용하여 사용 가능한 채널들을 지정해줘야 합니다
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109846850174984272/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109857562821673071/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                          Limiting channels                                          |
+|                                               채널 제한                                              |
 
 </div>
 
-Once channel is selected, boosters will be able to use this command only in designated channels.
+채널 선택이 끝났다면 서버 부스터들은 지정된 채널에서만 메세지 고정 기능을 사용할 수 있게 됩니다.
 
-### For boosters
+### 서버 부스터의 경우
 
-Once moderators allowed boosters to pin/unpin messages, they can pin/unpin messages in several way. If message is pinned already, the bot will unpin it instead, and vice versa.
+서버 관리자가 메세지 고정 기능을 허용했다면, 서버 부스터들은 여러가지 방법으로 메세지를 고정할 수 있습니다. 만약 메세지가 이미 고정되어 있을 경우, 봇은 해당 메세지를 고정 해제하게 됩니다.
 
  - ID
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109850923880153220/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109866717359898665/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                       Pinning message via ID                                        |
+|                                        메세지를 ID로 고정하기                                         |
 
 </div>
 
-Boosters can pass message ID to specify the message that they want to pin/unpin. Of course, message must be in the same channel where boosters call the command.
+서버 부스터들은 메세지 ID를 복사한 뒤, 봇에게 제공하여 해당 메세지를 고정하거나 고정 해제할 수 있습니다. 물론 메세지와 명령어를 부르는 채널은 서로 같아야 합니다.
 
- - Message Link
+ - 메세지 링크
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109851923424747632/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109867171179405493/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                   Pinning message via message link                                  |
+|                                     메세지를 메세지 링크로 고정하기                                    |
 
 </div>
 
-Of course, most users wouldn't have turned on developer mode in Discord, so they may not be able to copy raw and numeric message ID. In this case, they can copy message link to specify message.
+물론 대부분 유저들은 개발자 모드를 키지 않았기 때문에 메세지 ID를 복사 할 수 없을 수 있습니다. 이런 경우에는 메세지 링크를 복사하여 고정 기능을 사용할 수 있습니다
 
- - Reply
+ - 답장
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109852998311608411/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1109867591104745522/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                      Pinning message via reply                                      |
+|                                       메세지를 답장으로 고정하기                                       |
 
 </div>
 
-Or, just replying to message can reduce the tediousness. Boosters don't need to pass any data in this case because reply itself is data for the bot.
+아니면, 아예 고정하고픈 메세지에 답장하여 번거로움을 줄일 수 있습니다. 이 때에는 답장 자체가 봇에게는 메세지 데이터 이므로 딱히 다른 데이터를 명령어로 넘겨줄 필요가 없습니다
 
 ---
 
