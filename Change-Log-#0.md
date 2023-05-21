@@ -151,3 +151,11 @@ button which acts like switch now.
 </div>
 
 If unit or enemy has LD (Long Distance), or Omni attack, bot will notice users via displaying icon of each
+
+---
+
+<div align="center">
+
+<[Next Change Log](./Change-Log-%231)>
+
+</div>
