@@ -1,7 +1,5 @@
 # Change Log #0
 
----
-
 <div align="right">
 
 | 🌐 Language |
@@ -41,7 +39,6 @@ Another example is that it can consider ItF/CotC crystal treasure status, so eve
 magnification, bot will handle that automatically. As you can see the picture above, user set the magnification as 100%,
 but bot automatically set magnification to 700% because user assigned custom treasure with 0% ItF crystal treasure.
 
----
 
 ### Configuring Treasure
 
@@ -84,7 +81,6 @@ percentage by summing up `Power` like the picture below.
 
 </div>
 
----
 
 ### Activating treasure consideration
 
@@ -104,7 +100,6 @@ will find the treasure that can give maximum effect, and applies only that one. 
 Other values such as cooldown or drop from enemies are considered automatically. Bot notices users whether this stat 
 embed applies custom treasure or not. If full treasure is applied, it won't display such text in the embed. 
 
----
 
 ### Configuring the treasure
 
@@ -131,8 +126,6 @@ different stats for each users due to their own customized treasure setting, mak
 In this case, moderators can force users to always use full treasure via `p!serverconfig` command as well. **Users still
 can use customized treasure in DM of the bot, so keep in mind this.**
 
----
-
 ## Improvement of `p!config`
 
 <div align="center">
@@ -146,7 +139,6 @@ can use customized treasure in DM of the bot, so keep in mind this.**
 Bot shows list for switchable configuration, having `True` and `False` as list elements. This has been changed to the 
 button which acts like switch now.
 
----
 
 ## Displaying LD/Omni Icon
 
