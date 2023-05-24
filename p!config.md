@@ -10,7 +10,7 @@ This command allows you to adjust your preferences. For example, sometimes you m
 
 <div align="center">
 
-| <img src="https://user-images.githubusercontent.com/49793724/225783175-7bc7ff8d-041d-461f-9b5d-bca35a3d1456.png" width="60%" height="60%"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1111078969056440392/image.png" width="60%" height="60%"> |
 | :---: |
 | Configuration message |
 
