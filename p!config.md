@@ -24,7 +24,7 @@ Bot supports multilingual feature. You can make bot display texts with other lan
 
 - Default Level
 
-For `p!formstat` command, bot will always set level as 30, which is normal maximum level for most of units. You can make bot set other levels than 30. Range is from 1 to 50. If unit can't have more levels than your preference, bot will automatically set level to max level of that unit. If unit has basic type, bot will try to set level as 20+90 level always. Default setting is `30`.
+For `p!formstat` command, bot will always set level as 30, which is normal maximum level for most of units. You can make bot set other levels than 30. Range is from 1 to 60. If unit can't have more levels than your preference, bot will automatically set level to max level of that unit. If unit has basic type, bot will try to set level as 20+90 level always. Default setting is `30`.
 
 - Extra Information
 
@@ -61,3 +61,7 @@ Considering that users would evolve unit to true form most of time, they will ha
 </div>
 
 Even though it found several results with different unit, bot will allow you to directly pick 2nd/3rd form of each units only. Default setting is `False` since newbies may not have evolved units.
+
+- Treasure
+
+Bot also has capability to show stat value with consideration of treasures. For example, unit that has `Massive Damage` ability will give 3x ~ 4x damage to the proper targets. Users *could* use calculator to obtain the value considering treasure, but that's bit tedious job to do. Normally, users have to pass `-tr` argument to make bot show said values. If you turn on this config, this setting will be always activated when using `p!fs` command.
