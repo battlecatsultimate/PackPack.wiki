@@ -9,6 +9,7 @@
     &emsp;&ensp;∘&ensp;<a href="./p!help">p!help</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!locale">p!locale</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!optout">p!optout</a><br>
-    &emsp;&ensp;∘&ensp;<a href="./p!prefix">p!prefix</a>
+    &emsp;&ensp;∘&ensp;<a href="./p!prefix">p!prefix</a><br>
+    &emsp;&ensp;∘&ensp;<a href="./p!timezone">p!timezone</a><br>
   </details>
 </details>
