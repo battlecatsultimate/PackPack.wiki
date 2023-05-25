@@ -12,7 +12,6 @@
     &emsp;&ensp;∘&ensp;<a href="./p!prefix">p!prefix</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!timezone">p!timezone</a><br>
   </details>
-
   <details>
     <summary>&ensp; 🔢 <a href="./Math-Related-Commands">Math Related Commands</a></summary>
   </details>
