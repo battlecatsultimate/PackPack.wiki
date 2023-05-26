@@ -82,7 +82,7 @@ Example : `p!c 2 * (1 + 4)`, `p!c 2 * (1 + 4 * (3 + 2))`, `p!c 2 * [1 + 4 * {3 +
 
 Example : `p!c |5 - 10|`
 
-- **[Factorial](https://en.wikipedia.org/wiki/Factorial) (`!`)
+- **[Factorial](https://en.wikipedia.org/wiki/Factorial) (`!`)**
 
 Example : `p!c 5!`, `p!c (5 * 2)!`
 
