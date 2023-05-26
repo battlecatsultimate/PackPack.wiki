@@ -82,6 +82,10 @@ Example : `p!c 2 * (1 + 4)`, `p!c 2 * (1 + 4 * (3 + 2))`, `p!c 2 * [1 + 4 * {3 +
 
 Example : `p!c |5 - 10|`
 
+- **[Factorial](https://en.wikipedia.org/wiki/Factorial) (`!`)
+
+Example : `p!c 5!`, `p!c (5 * 2)!`
+
 ---
 
 ### **Functions**
@@ -223,3 +227,15 @@ Example : `p!c sqrt3(8)`, `p!c sqrt10(1024)`
 This performs same thing as `e^x`.
 
 Example : `p!c exp(2)`
+
+- **[Permutation](https://en.wikipedia.org/wiki/Permutation) (`npr(value, value)`|`NpR`)**
+
+This function requires two formula, or value unlike any other functions. For example, if you want to specify `n` as 5, and `r` as 3, you can write down either `5p3`, or `npr(5, 3)`
+
+Example : `p!c npr(5 * 2, 3)`, `p!c 7p2`
+
+- **[Combination](https://en.wikipedia.org/wiki/Combination) (`ncr(value, value)`|`NcR`)**
+
+Similar like permutation function, you have to write down either `5c3` or `ncr(5, 3)`
+
+Example : `p!c ncr(5 * 2, 3)`, `p!c 7c2`
