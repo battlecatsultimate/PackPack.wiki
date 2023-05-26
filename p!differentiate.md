@@ -38,7 +38,7 @@ DM : Allowed
 
 </div>
 
-If the formula and the value are provided, bot will use numerical methods to obtain differentiated formula with specified value. For example, if we define formula as $f(x) = sin(x)$, and value as $v$, then what bot will return is ${f(v)}'$. Of course, this uses numerical methods, please keep in mind that the obtained value won't be exactly same with real value always. As parameter section says, $h$ is same with 10⁻⁸ as default, and if algorithm isn't specified, bot will use `Central Difference Method` as default since this gives better accuracy ($O(h^{2})$).
+If the formula and the value are provided, bot will use numerical methods to obtain differentiated formula with specified value. For example, if we define formula as $f(x) = sin(x)$, and value as $v$, then what bot will return is ${f(v)}'$. Of course, this uses numerical methods, please keep in mind that the obtained value won't be exactly same with real value always. As parameter section says, $h$ is same with 10⁻⁸ as default, and if algorithm isn't specified, bot will use `Central Difference Method` as default since this gives better accuracy ( $O(h^{2})$ ).
 
 ### About algorithm
 
