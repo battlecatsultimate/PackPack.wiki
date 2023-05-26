@@ -14,7 +14,7 @@
   </details>
   <details>
     <summary>&ensp; 🔢 <a href="./Math-Related-Commands">Math Related Commands</a></summary>
-    &emsp;&ensp;∘&ensp;<a href="./p!calculate">p!calculate</a><br>
+    &emsp;&ensp;∘&ensp;<a href="./p!calculator">p!calculator</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!differentiate">p!differentiate</a><br>
     &emsp;&ensp;∘&ensp;<a href="./p!integrate">p!integrate</a><br>
   </details>
