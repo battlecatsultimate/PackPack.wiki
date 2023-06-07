@@ -168,6 +168,6 @@ Or, just replying to message can reduce the tediousness. Boosters don't need to 
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%230)>
+<[Next Change Log](./Change-Log-%232) | [Previous Change Log](./Change-Log-%230)>
 
 </div>
