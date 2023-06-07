@@ -14,7 +14,7 @@
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115834097105903696/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115849526708801576/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
 |                                          12.4 유닛 데이터 예시                                        |
 
@@ -26,7 +26,7 @@
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115835779483189278/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115849206977015828/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
 |                                    이전 도움 명령어의 인자 정보 표시                                   |
 
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115836514564325438/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115849426745954365/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
 |                                       새로운 인자 정보 표시 형식                                       |
 
