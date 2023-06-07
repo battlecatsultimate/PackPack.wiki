@@ -71,7 +71,7 @@
 
 <div align="center">
 
-| <image width=50% height=50% src="https://i.namu.wiki/i/tp_6LwT8pSdbCis9M0F33pFs_PUoyYoy8Th63Mexf047T6koCCX4b_cYK5nenVPXU3x0bKPen0zlo1VXKV_dWzn4MwrbESRoit5QZKQVden7-kySw25IG3sRFyOmSQoshLeg7r6xmVFwMfPYASpg5A.webp"> |
+| <image src="https://i.namu.wiki/i/tp_6LwT8pSdbCis9M0F33pFs_PUoyYoy8Th63Mexf047T6koCCX4b_cYK5nenVPXU3x0bKPen0zlo1VXKV_dWzn4MwrbESRoit5QZKQVden7-kySw25IG3sRFyOmSQoshLeg7r6xmVFwMfPYASpg5A.webp"> |
 |:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
 |                                                                                                      게임 내 보물 파워                                                                                                      |
 
