@@ -1,101 +1,56 @@
-Change Log #2
+# 체인지 로그 #2
 
 <div align="right">
 
-| 🌐 Language |
+| 🌐 언어 |
 | :---: |  
-| [🇰🇷 한국어](./Change-Log-%232-ko-KR) |
+| [🇺🇸 영어](./Change-Log-%232) |
 
 </div>
 
-## 12.4 Data
+## 12.4 데이터
 
-Now bot will be able to search 12.4 BC data. This includes new unit/enemy/stages, and currently enemy-only ability, counter surge along with several other new data.
+이제 봇이 냥코 12.4의 데이터를 검색할 수 있게 됩니다. 이는 여러 데이터와 함께, 특히, 유닛/적/스테이지 데이터와 현재 적만 사용 가능한 능력인 열파 반격 능력을 포함합니다.
 
 <div align="center">
 
 | <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115834097105903696/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                        12.4 unit data example                                       |
+|                                          12.4 유닛 데이터 예시                                        |
 
 </div>
 
-For now, only unit names and enemy names are translated into temporary names. **Keep in mind that these translated names aren't official, and they can be changed to correct official name in the future.**
+현재 번역된 이름이 없으므로 냥코 일본판 이름을 제공하거나 ID를 제공하여 검색해야만 합니다
 
----
-
-### Translated Name
-
-#### Unit Name
-
-##### New TF
-
-- 123 `ヴァルヴァルにゃんこ`  ->   **Armor Cats**
-  - This is because unit explanation says it's goddess' armor. Direct translation is `Valval Cat`, and `Val` should come from `Valkyrie`, but since EN just goes with simple name such as `Bean Cat`, I decided to use `Armor Cats`.
-- 409 `再会のちびレイ`  ->  **Reunion Ayanami**
-  - I used translator for this part, but I can't find good adjective for `再会`, it means `Meet again`, `Reunite`, etc. For now name will be `Reunion Ayanami` thus.
-- 413 `決意のエヴァ初号機＆ネコ`  ->  **Determined Eva Unit-01 & Cat**
-- 488 `神殺しの船NNNネコヴンダー`  ->  **Godslayer Ship NNN Wunder**
-  - In the word `神殺`, `神` means `God`, and `殺` means `Death`, or `Murder/Kill`, so yeah, Godslayer.
-- 621 `にゃんこ研究家`  ->  **Cat Researcher**
-  - `にゃんこ` is normally mentioned as `Cat` in EN.
-- 633 `大妖怪結社チュンチュン` -> `Chunchun Busters`
-  - Direct translation is `Great Yokai Busters Chunchun`. However, considering EN's naming, `Chunchun Busters` sounded better.
-
-##### New Units
-
-- 709 `隻眼の少女アスカ` | `碧眼の魔女アスカ`  ->  **One-eyed Girl Asuka** | **Blue-eyed Witch Asuka**
-- 710 `エヴァ第１３号機` | `エヴァ第１３号機＆ネコ`  ->  **Eva Unit-13** | **Eva Unit-13 & Cat**
-- 711 `バララガの誓い` | `オヨメノパサラン`  ->  **Vow of Balaluga** | **Oyomeno Pasalan**
-  - Used direct translation for `Oyomeno Pasalan` due to failure to get proper reference.
-- 712 `カオルガ` | `カオランパサラン`  ->  **Kaoluga** | **Kaolan Pasalan**
-  - `Kao` means `Face` in Japanese.
-- 713 `古びたタマゴ:N203` | `紫のタマゴ:N203` | `ネコピエロ`  ->  **Ancient Egg: N203** | **Violet Egg: N203** | **Cat Pierrot**
-
-#### Enemy Name
-
-- 647  ->  **Eva Unit-13**
-- 648  ->  **Pierrot Castle**
-- 649 `聖天ゴクラッコ`  ->  **Holy Angel Otter**
-  - In word `聖天`, `聖` means `Holy`, and `天` means `Sky`, but usually `Angel` is mentioned as `天史`. We can assume that `天` is some sort of shortened word of `Angel`.
-  - `ラッコ` is `Otter`. `ゴク` is `国` I assume. This is because if we then write `天国`, it means `Heaven`. It's weird to put `Heaven` into the name, so I just went with `Angel`.
-- 650 `超暴獣イビルージョン`  ->  **Great Violent Beast Evirujohn**
-  - In the word `超暴獣`, `超` means `Great`, or `Super`, `暴` means `Violent`, `獣` means `Beast`
-  - ... `イビル` could be interpreted as `Bullying`, and `ジョン` is just `John`. I tried to merge `Evil` and `John`, but with weird distortion, so it became `Evirujohn`.
-- 651  ->  **Shinji Castle**
-  - This is just Shinji sitting on chair in train station. However, for simplicity, I just decided to pick `Shinji Castle`.
-
----
-
-## Help Command Markdown
+## 도움 명령어 마크다운
 
 <div align="center">
 
 | <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115835779483189278/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                Help command's argument display before                               |
+|                                    이전 도움 명령어의 인자 정보 표시                                   |
 
 </div>
 
-Until now, bot showed command's argument (parameter) information like above. This could be still fine, but texts looked too compacted, and it ruined readability a bit. Since Discord now supports more markdown formats, bot will show argument information like below.
+지금까지 봇은 인자 (파라미터) 정보를 위의 사진과 같이 표기해 왔습니다. 전반적으로 큰 문제는 없지만 글자들이 너무 밀집되어 있어 가독성이 떨어진다는 문제점이 있었습니다. 이제 디스코드가 더 다양한 마크다운 형식을 지원하므로 가독성 문제를 해결하기 위해 아래의 사진과 같이 변경되었습니다.
 
 <div align="center">
 
 | <img src="https://cdn.discordapp.com/attachments/642008685199228946/1115836514564325438/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                            New way of displaying argument using markdown                            |
+|                                       새로운 인자 정보 표시 형식                                       |
 
 </div>
 
-## Bug Fixes
+## 버그 수정
 
-- Fixed bot not being able to catch new event data due to game's structure change.
-- Fixed alias command listing aliases with weird markdown formats.
+- 게임 코드 구조 변경으로 인해 봇이 이벤트 데이터를 확인하지 못 하는 문제를 해결하였습니다.
+- 보조 이름 명령어들이 보조 이름을 잘못된 마크다운 형식으로 나열하는 문제를 해결하였습니다.
 
 ---
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%231)>
+<[이전 로그](./Change-Log-%231-ko-KR)>
 
 </div>
