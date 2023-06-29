@@ -96,6 +96,6 @@ Until now, bot showed command's argument (parameter) information like above. Thi
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%231)>
+<[Next Change Log](./Change-Log-%233) | [Previous Change Log](./Change-Log-%231)>
 
 </div>
