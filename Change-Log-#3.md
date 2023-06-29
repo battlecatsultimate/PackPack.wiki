@@ -4,7 +4,7 @@
 
 | 🌐 Language |
 | :---: |  
-| [🇰🇷 한국어](./Change-Log-%232-ko-KR) |
+| [🇰🇷 한국어](./Change-Log-%233-ko-KR) |
 
 </div>
 
