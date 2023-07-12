@@ -36,6 +36,6 @@ Since BC now fully supports Thai since 12.4, bot will also offer users the featu
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%232)>
+<[Next Change Log](./Change-Log-%233) | [Previous Change Log](./Change-Log-%232)>
 
 </div>
