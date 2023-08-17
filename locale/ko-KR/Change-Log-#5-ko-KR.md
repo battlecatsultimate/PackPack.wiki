@@ -1,104 +1,104 @@
-# Change Log #5
+# 체인지 로그 #5
 
 <div align="right">
 
-| 🌐 Language |
+| 🌐 언어 |
 | :---: |  
-| [🇰🇷 한국어](./Change-Log-%235-ko-KR) |
+| [🇺🇸 English](./Change-Log-%235) |
 
 </div>
 
-## More Thai Support
+## 태국어 추가 지원
 
 <div align="center">
 
 | <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141556818519277578/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                       Stage information in Thai                                     |
+|                                      태국어로 되어 있는 스테이지 정보                                   |
 
 </div>
 
-Stage names in Thai weren't supported before because Ponos didn't upload translations in their server. They uploaded full translation data in their server recently, so bot can show stage name in Thai from now on. Also there was problem that thai letters in image were displayed as boxes. This problem has fixed as well.
+스테이지 이름은 포노스가 서버에 번역된 이름을 올리지 않은 이유로 태국어는 지원하지 않았었습니다. 하지만 최근 포노스가 번역된 이름을 서버에 올렸기 때문에 이제부터 봇도 태국어 스테이지 이름도 지원할 수 있게 되었습니다. 또한 이미지에서 태국어 글자들이 네모로 보이는 문제가 있었는데 이 부분도 해결되었습니다.
 
-## DPS Graph
+## DPS 그래프
 
-Based on [Surge Theory](https://docs.google.com/document/d/1qhYUwA5SoFtMAcMgpyvmvZxtCnWqlsjsYcj2kuS5L8k/edit#heading=h.3zab35rxfcah), bot can draw DPS graph depending on each range, with consideration of surge and wave.
+[열파 이론](https://docs.google.com/document/d/1qhYUwA5SoFtMAcMgpyvmvZxtCnWqlsjsYcj2kuS5L8k/edit#heading=h.3zab35rxfcah)에 근거하여, 봇이 각 사거리에 따른 열파와 파동을 고려한 DPS 그래프를 그릴 수 있게됩니다.
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141558075967414373/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141592707224051814/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                          DPS graph example                                          |
+|                                            DPS 그래프 예시                                           |
 
 </div>
 
-As you can see, not only unit/enemy's base attack, but also bot considered surge's dps as well, so users can see on which range would make target receive more or less damage. Graph itself has high resolution like below too
+위의 그림처럼 유닛/적의 기본 공격 뿐만 아니라 파동 및 열파도 고려하기 때문에 유저들이 어느 사거리에서 더 높은 DPS를 보이는지, 혹은 더 낮은 DPS를 보이는지 비교할 수 있습니다. 그래프 사진 또한 아래와 같이 높은 해상도를 갖고 있기 때문에 자세하게 보실 수 있습니다.
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141558020518719488/graph.png" width=50%> |
+| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141592670481956914/graph.png" width=50%> |
 | :-----------------------------------------------------------------------------------------------------------: |
-|                                                      Graph image                                              |     
+|                                                      그래프 사진                                              |     
 
 </div>
 
-### `p!formdps` Command
+### `p!formdps` 명령어
 
-For unit, users can view DPS graph by calling `p!formdps` command. Since this graph is only about attack, it doesn't have that many kinds of parameters. You can apply level and talent just like `p!formstat` command, but special thing about this command is considering treasure.
+유닛의 경우, 유저들은 `p!formdps` 명령어를 통해 DPS 그래프를 볼 수 있습니다. 그래프가 공격력에만 관련되어 있으므로 명령어에서 설정할 수 있는 인자의 종류는 그렇게 많지 않습니다. `p!formstat` 명령어처럼 레벨과 본능을 적용할 수 있고, 여기서 이 명령어의 특별한 점으로 보물을 고려한 그래프를 그릴 수 있다는 점입니다.
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141560932682711090/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141602171482275921/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                 DPS graph with considering treasure                                 |
+|                                        보물을 고려한 DPS 그래프                                       |
 
 </div>
 
-Since unit has special abilities such as `Strong Against`, `Massive Damage`, or those abilities which give increase to damage, DPS may vary depending on targets. For this, bot has capability to show both normal DPS graph, and DPS graph with consideration of treasure. With this way, users can compare how strong specified unit can be for proper targets, and rest of them.
+유닛은 `매우 강하다`, `초데미지`, 혹은 공격력에 영향을 주는 능력들로 인해 타겟마다 DPS가 달라질 수 있습니다. 이를 위해 봇은 일반 DPS 그래프와 보물을 고려한 실질적 DPS 그래프를 동시에 그려 표시할 수 있습니다. 이 방법을 통해, 제대로 된 타겟들에게 DPS는 다른 타겟들에 비해 어떻게 다른지 비교할 수 있습니다.
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141561945284161556/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141602693903818883/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                Unit stat embed with DPS graph button                                |
+|                                   DPS 그래프 버튼과 유닛 스탯 임베드                                   |
 
 </div>
 
-Other than calling `p!formdps` command, users can access DPS graph via button in unit's stat embed. Click `DPS Graph` button, and users can easily access DPS graph of said unit.
+`p!formdps` 명령어를 부르는 방법 외에, 유저들은 유닛 스탯 임베드를 통해 DPS 그래프에 쉽게 접근할 수 있습닏. `DPS 그래프` 버튼을 클릭하여 해당 유닛의 DPS 그래프에 쉽게 접근할 수 있습니다.
 
-### `p!enemydps` Command
+### `p!enemydps` 명령어
 
-For enemies, users can access DPS graph by calling command `p!enemydps`. This command only has one type of parameter : Magnification, parameter being `-m`. Again, since DPS graph is only about damage, users has to pass only one value when modifying magnification. 
+적의 경우, 유저들은 `p!enemydps` 명령어를 통해 DPS 그래프를 볼 수 있습니다. 이 명령어는 단 하나의 인자만 허용합니다 : 배율, `-m` 인자로 통해 설정 가능합니다. 위에서 언급되어 있듯이, 그래프가 공격력과 관련되어 있기 때문에 배율을 조정할 때 공격력 배율 1개만 제공해 주면 됩니다. 
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141563330239143936/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141603737991905300/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                          Enemy's DPS graph                                          |
+|                                            적의 DPS 그래프                                           |
 
 </div>
 
-Just like unit, users can also access DPS graph via enemy stat embed like below
+유닛의 경우와 비슷하게, 적 스탯 임베드를 통해서 DPS 그래프에 접근할 수도 있습니다.
 
 <div align="center">
 
 | <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141563814400249896/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
-|                                 DPS graph button in enemy stat embed                                |
+|                                   적 스탯 임베드 내의 DPS 그래프 버튼                                  |
 
 </div>
 
-## Bug Fix
+## 버그 수정
 
-- Fixed bug where Master of the Pacific unit had incorrect targeting when talents are applied
-- Fixed bug where Thai letters weren't rendered properly in any images (i.e. `p!stageinfo`)
-- Fixed problem that bot takes talent level value only up to 5 types of talents (bot didn't consider super talent)
-- Fixed bug that bot didn't show effective value for damage in compacted mode
+- 태평양의 주인 유닛의 본능이 올바르게 적용되지 않는 문제 수정
+- 이미지 내의 태국어 글자가 네모로 표기되는 현상 수정 (예: `p!stageinfo`)
+- 레벨 설정 시 5 종류의 본능까지만 처리하는 문제 해결 (봇이 진본능을 고려하지 않는 문제)
+- 스탯 임베드 압축 모드에서 유닛의 보물을 고려한 실질적 스탯이 제대로 표기되지 않는 현상 수정
 
 ---
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%234)>
+<[이전 로그](./Change-Log-%234-ko-KR)>
 
 </div>
