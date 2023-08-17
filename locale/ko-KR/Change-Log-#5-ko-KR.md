@@ -82,7 +82,7 @@
 
 <div align="center">
 
-| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141563814400249896/image.png"> |
+| <img src="https://cdn.discordapp.com/attachments/966783925068374027/1141603685135294504/image.png"> |
 | :-------------------------------------------------------------------------------------------------: |
 |                                   적 스탯 임베드 내의 DPS 그래프 버튼                                  |
 
