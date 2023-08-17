@@ -99,6 +99,6 @@
 
 <div align="center">
 
-<[이전 로그](./Change-Log-%234-ko-KR)>
+<[이전 체인지 로그](./Change-Log-%234-ko-KR)>
 
 </div>
