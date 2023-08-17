@@ -66,7 +66,7 @@ Since unit has special abilities such as `Strong Against`, `Massive Damage`, or 
 
 Other than calling `p!formdps` command, users can access DPS graph via button in unit's stat embed. Click `DPS Graph` button, and users can easily access DPS graph of said unit.
 
-### `p!enemydps`
+### `p!enemydps` Command
 
 For enemies, users can access DPS graph by calling command `p!enemydps`. This command only has one type of parameter : Magnification, parameter being `-m`. Again, since DPS graph is only about damage, users has to pass only one value when modifying magnification. 
 
