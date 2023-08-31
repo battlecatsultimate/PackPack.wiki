@@ -38,9 +38,9 @@ For now, only unit names and enemy names are translated into temporary names. **
 
 ## Enemey
 
-- 654 `メガメェメェ` -> `Mega Baa Baa`
+- 654 - `メガメェメェ` -> `Mega Baa Baa`
   - `メェメェ` is official BCJP name of `Baa Baa`, and `メガ` means `Mega`, simple as that
-- 655 `超牙獣クロコックス` -> `Super Fang Beast Crocox`
+- 655 - `超牙獣クロコックス` -> `Super Fang Beast Crocox`
   - `超牙獣`, in this word, `超` means `Super`, `牙` means `Fang`, `獣` means `Beast`
   - This is referred from enemy in monster hunter called `Tigrex`, or `ティガレックス (Tigarekkusu)`. `クロコックス`'s pronunciation is `Kurokokkusu`, which makes `Crocox` the most similar translation
   - Alternative name could be `Crocodylus Crocox`, but `Crocodylus` can be anything (Crocodile, Alligator, and so on), so I will just go with `Super Fang Beast Crocox`
