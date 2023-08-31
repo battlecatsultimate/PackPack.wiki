@@ -99,6 +99,6 @@ Just like unit, users can also access DPS graph via enemy stat embed like below
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%234)>
+<[Next Change Log](./Change-Log-%236) | [Previous Change Log](./Change-Log-%234)>
 
 </div>
