@@ -55,6 +55,6 @@ For now, only unit names and enemy names are translated into temporary names. **
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%235)>
+<[Next Change Log](./Change-Log-%237) | [Previous Change Log](./Change-Log-%235)>
 
 </div>
