@@ -8,9 +8,9 @@
 
 </div>
 
-## Frame Unit Support
+## Proper Frame Unit Support
 
-Bot has been supporting second unit display for commands that need to display stat which is related with timings, such as `p!formstat` or `p!enemy stat`. There was parameter that makes bot show such data in second unit, but there was no parameter which does opposite. After suggestion from user, now bot has parameter that allows it to show unit with frame. These commands will have newly added parameter `-f` or `-fr`, and these two parameters will make bot show information in frame unit
+Bot has been supporting second unit display for commands that need to display stat which is related with timings, such as `p!formstat` or `p!enemystat`. There was parameter that makes bot show such data in second unit, but there was no parameter which does opposite. After suggestion from user, now bot has parameter that allows it to show unit with frame. These commands will have newly added parameter `-f` or `-fr`, and these two parameters will make bot show information in frame unit
 
 <div align="center">
 
