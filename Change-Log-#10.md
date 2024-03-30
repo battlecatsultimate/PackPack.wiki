@@ -12,9 +12,9 @@
 
 <div align="center">
 
-| <img src="./CL-00.png"> |
-| :---------------------: |
-|  13.3 unit data example |
+| <img src="./image/CL10-00.png"> |
+| :-----------------------------: |
+|      13.3 unit data example     |
 
 </div>
 
