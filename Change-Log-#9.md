@@ -30,6 +30,6 @@ Bot has been supporting second unit display for commands that need to display st
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%238)>
+<[Next Change Log](./Change-Log%239) | [Previous Change Log](./Change-Log-%238)>
 
 </div>
