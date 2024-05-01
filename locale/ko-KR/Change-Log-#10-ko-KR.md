@@ -15,7 +15,7 @@
 
 <div align="center">
 
-| <img src="./image/CL10-00-ko-KR.png"> |
+| <img src="./image/CL10/00-ko-KR.png"> |
 | :-----------------------------------: |
 |          13.3 유닛 데이터 예시          |
 
