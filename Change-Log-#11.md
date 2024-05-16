@@ -34,6 +34,6 @@ Since community has found this feature, I directly made the bot display this fea
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2310)>
+<[Next Change Log](./Change-Log-%2312) | [Previous Change Log](./Change-Log-%2310)>
 
 </div>
