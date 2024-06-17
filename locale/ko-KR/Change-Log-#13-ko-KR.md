@@ -15,7 +15,7 @@
 
 <div align="center">
 
-| <img src="./image/CL12/00-ko-KR.png"> |
+| <img src="./image/CL13/00-ko-KR.png"> |
 | :-----------------------------------: |
 |         13.4 공식 한국어 이름 예시          |
 
