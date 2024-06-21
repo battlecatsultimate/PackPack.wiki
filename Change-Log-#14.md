@@ -2,9 +2,9 @@
 
 <div align="right">
 
-|               🌐 Language               |
-|:---------------------------------------:|  
-| [🇰🇷 한국어](./Change-Log-%2314-ko-KR.md) |
+|             🌐 Language              |
+|:------------------------------------:|  
+| [🇰🇷 한국어](./Change-Log-%2314-ko-KR) |
 
 </div>
 
@@ -60,6 +60,6 @@ Above user list is users who translated to Russian. They will be credited in mai
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2313.md)>
+<[Previous Change Log](./Change-Log-%2313)>
 
 </div>
