@@ -2,8 +2,8 @@
 
 <div align="right">
 
-| 🌐 Language |
-| :---: |  
+|             🌐 Language              |
+|:------------------------------------:|  
 | [🇰🇷 한국어](./Change-Log-%2313-ko-KR) |
 
 </div>
@@ -13,7 +13,7 @@
 <div align="center">
 
 | <img src="./image/CL13/00.png"> |
-| :-----------------------------: |
+|:-------------------------------:|
 |    13.4 global data example     |
 
 </div>
@@ -22,6 +22,6 @@ Now bot has capability to search data with any kind of supported language. There
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2312)>
+<[Next Change Log](./Change-Log-%2314.md) | [Previous Change Log](./Change-Log-%2312.md)>
 
 </div>
