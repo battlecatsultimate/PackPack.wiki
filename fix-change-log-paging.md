@@ -10,9 +10,6 @@
 
 ## 모든 버전의 13.4 언어 데이터 지원
 
-
-이제 봇이 냥코 13.4의 데이터를 검색할 수 있게 됩니다
-
 <div align="center">
 
 | <img src="./image/CL13/00-ko-KR.png"> |
@@ -27,6 +24,6 @@
 
 <div align="center">
 
-<[다음 체인지 로그](./Change-Log-%2313-ko-KR) | [이전 체인지 로그](./Change-Log-%2312-ko-KR)>
+<[다음 체인지 로그](./Change-Log-%2314-ko-KR) | [이전 체인지 로그](./Change-Log-%2312-ko-KR)>
 
 </div>
