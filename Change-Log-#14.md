@@ -60,6 +60,6 @@ Above user list is users who translated to Russian. They will be credited in mai
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2313)>
+<[Next Change Log](./Change-Log-%2315) | [Previous Change Log](./Change-Log-%2313)>
 
 </div>
