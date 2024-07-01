@@ -1,4 +1,4 @@
-# Change Log #16
+# 체인지 로그 #16
 
 <div align="right">
 
