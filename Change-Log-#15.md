@@ -61,12 +61,12 @@ name in the future.**
 </div>
 
 Now bot can support new 13.5 feature, colosseum stage's limitation, and display information into embed. Also to improve
-readability, I used markdown text formatting to clearly separate each type of limit
+readability, I used Markdown text formatting to clearly separate each type of limit
 
 ---
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2314)>
+<[Next Change Log](./Change-Log-%2316) | [Previous Change Log](./Change-Log-%2314)>
 
 </div>
