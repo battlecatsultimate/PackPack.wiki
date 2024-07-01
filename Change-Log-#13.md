@@ -20,6 +20,8 @@
 
 Now bot has capability to search data with any kind of supported language. There was additional exclusive unit in BCKR/BCTW 13.4, so this unit will have temporarily translated name like picture above.
 
+---
+
 <div align="center">
 
 <[Next Change Log](./Change-Log-%2314) | [Previous Change Log](./Change-Log-%2312)>
