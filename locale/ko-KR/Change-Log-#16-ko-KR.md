@@ -163,6 +163,6 @@ Now `p!serverconfig` 명령어는 이제 깔끔한 느낌을 주기 위해서 �
 
 <div align="center">
 
-[이전 체인지 로그](./Change-Log-%2315-ko-KR)>
+<[다음 체인지 로그](./Change-Log-%2317-ko-KR) | [이전 체인지 로그](./Change-Log-%2315-ko-KR)>
 
 </div>

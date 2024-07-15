@@ -178,6 +178,6 @@ polishing. If you found any problem, feel free to join
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2315)>
+<[Next Change Log](./Change-Log-&2317) | [Previous Change Log](./Change-Log-%2315)>
 
 </div>
