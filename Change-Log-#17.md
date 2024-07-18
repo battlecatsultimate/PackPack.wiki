@@ -90,6 +90,6 @@ and automatically change the language of the bot for that server. Of course, thi
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2316)>
+<[Next Change Log](./Change-Log-%2318-ko-KR) | [Previous Change Log](./Change-Log-%2316)>
 
 </div>
