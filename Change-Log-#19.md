@@ -126,6 +126,6 @@ section, making it easier to be found
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2318)>
+<[Next Change Log](./Change-Log-%2320) | [Previous Change Log](./Change-Log-%2318)>
 
 </div>

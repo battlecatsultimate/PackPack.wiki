@@ -92,6 +92,6 @@ formstat` 형식과 같이 부르면 바로 해당 명령어에 대한 설명을
 
 <div align="center">
 
-<[이전 체인지 로그](./Change-Log-%2318-ko-KR)>
+<[다음 체인지 로그](./Change-Log-%2320-ko-KR) | [이전 체인지 로그](./Change-Log-%2318-ko-KR)>
 
 </div>
