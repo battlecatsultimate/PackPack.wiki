@@ -18,7 +18,7 @@
 
 </div>
 
-Now bot has capability to search data with any kind of supported language. There was additional exclusive unit in BCKR/BCTW 13.4, so this unit will have temporarily translated name like picture above.
+Now bot has capability to search data with any kind of supported language
 
 ---
 
