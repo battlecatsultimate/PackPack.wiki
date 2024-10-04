@@ -24,6 +24,6 @@ Now bot has capability to search data with any kind of supported language
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2319)>
+<[Next Change Log](./Change-Log-%2321) | [Previous Change Log](./Change-Log-%2319)>
 
 </div>
