@@ -83,6 +83,6 @@
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2320-ko-KR)>
+<[Previous Change Log](./Change-Log-%2321-ko-KR)>
 
 </div>

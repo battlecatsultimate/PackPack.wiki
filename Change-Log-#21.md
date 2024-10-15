@@ -70,6 +70,6 @@ actual DPS, so bot will consider this ability as well
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2320)>
+<[Next Change Log](./Change-Log-%2322) | [Previous Change Log](./Change-Log-%2320)>
 
 </div>
