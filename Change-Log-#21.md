@@ -1,4 +1,4 @@
-# Change Log #20
+# Change Log #21
 
 <div align="right">
 
@@ -8,79 +8,65 @@
 
 </div>
 
-## Slash Command Rework
-
-Slash command is good user-friendly feature in Discord. However, developing them is quite painful
-procedures. So I left it abandoned for long time. For example, while all the message commands allows
-users to use interactive UIs such as buttons or lists. However, equivalent ones for slash commands 
-still required users to select reaction instead. Another major problem of slash command was not 
-being able to query units, enemies, or stages. Users had to provide exact name of what they want to
-search to make it work. I encountered one bug related with slash command, and while I'm at it, I 
-decided to rework all these 3 slash commands, so that users can use them more conveniently
-
-### `/fs` Command
+## 13.7 Data
 
 <div align="center">
 
-|       <img src="./image/CL21/00.png">        |
-|:--------------------------------------------:|
-| `/fs` command allowing users to search units |
+| <img src="./image/CL21/00.png"> |
+|:-------------------------------:|
+|     13.7 unit data example      |
 
 </div>
 
-It's easy to understand if you think that `p!fs` message command is now migrated into `/fs` slash 
-command as well. Users can query any units with interactive UIs like the picture above. Also one 
-good thing about slash command is auto-complete feature
+Now bot supports 13.7 data
 
-<div align="center">
-
-|    <img src="./image/CL21/01.png">     |
-|:--------------------------------------:|
-| Auto completion in `/fs` slash command |
-
-</div>
-
-Whenever user types the unit's name, PackPack will now suggest you possible name options. Once you
-select it, after adjusting other parameters, bot will bring that unit directly to the users
-
-### `/es` Command
-
-<div align="center">
-
-|    <img src="./image/CL21/02.png">     |
-|:--------------------------------------:|
-| Auto completion in `/es` slash command |
-
-</div>
-
-`/es` command is exactly same like `/fs`. Bot will allow users to search through enemies along with 
-suggested name like the picture above. 
-
-### `/si` Command
-
-<div align="center">
-
-|    <img src="./image/CL21/03.png" >    |
-|:--------------------------------------:|
-|    <img src="./image/CL21/04.png" >    |
-| Auto completion in `/si` slash command |
-
-</div>
-
-`/si` command is little bit different from other two slash commands. This is because `/si` command
-also allows users to filter stage by maps and map categories. But don't worry. Bot will suggest maps
-and map categories properly for each parameter, and bot directly suggests filtered stages only to 
-users when handling `name` parameter like the 1st picture above.
+For now, only unit names and enemy names are translated into temporary names. **Keep in mind that these translated names aren't official, and they can be changed to correct official name in the future.**
 
 ---
 
-All these 3 slash commands reworks are in very early phase. So there can be critical bug that make
-commands not work together. Also on the code side, now normal message command codes and slash 
-command codes are mixed together, making them compatible each other. So normal message commands also
-may have critical bugs as well. Once you found the problems, please notify the developer in
-[support server](https://discord.gg/hnRBMpmrqW)
+### Unit Name
+#### New UF
+- 158 `毘沙門軍神・上杉謙信` -> **Phantasmal Kenshin**
+    - It's unclear that new UF for Kenshin will get this name or not despite considering wargod's naming format. But it's better than choosing this way instead of direct translation
+#### New TF
+- 111 `野跳ねる白猫ノノCC` -> **White Cat Nono CC**
+    - Actual translation is `Exciting White Cat Nono CC`, but just went with `White Cat Nono CC`
+- 303 `ネコ給食当番` -> **School Lunch Cat**
+    - This is related with culture in East Asia in the school. Basically, school provides lunch to students, and students distributes foods to other students in each class. Every week or day, each students get turn to distribute the food, and this is what `給食当番` means. Since America or other area don't have culture like this, so I just went with `School Lunch Cat`
+- 568 `イディ:NX` -> **Idi: NX**
+- 649 `絶影の忍神・服部半蔵` -> **Immortal Hanzo**
+- 683 `吸血鬼公爵・真田幸村` -> **Vampire Duke Yukimura**
+#### New Units
+- 768 `たいてんき` | `たいてんきCC` -> **Taitenki** | **Taitenki CC**
+- 769 `花咲かじいさん` | `暴食怪樹オオザクラ` -> **Hanasaka Jiisan** | **Monster Tree Oozakura**
+    - `花咲かじいさん` is based on folklore in Japan called [Hanasaka Jiisan](https://en.wikipedia.org/wiki/Hanasaka_Jiisan). Considering ultra soul's first forms' names directly reference to name of the folklores, I went with `Hanasaka Jiisan`
+    - This is bad translation. `暴食` means `Overeating`, `怪樹` means `Monstrous Tree`. `オオザクラ` means `Big Cherry Blossom`. Just like its appearance, it's `Overeating Monster Tree Big Cherry Blossom`. But using the term `Big Cherry Blossom` is weird, so I borrowed Japanese pronunciation directly as `Oozakura`
+- 770 **Oozakura Spirit**
+- 771 `生命の賢者Dr.ノーヴァ` | `生命の賢者ネコノーヴァ` -> **Sage of Life Dr. Nova** | **Sage of Life Nova Cat**
+- 772 `パンプキンソドム` | `ソドム・オー・ランタン` -> **Pumpkin Sodom** | **Sodom O' Lantern**
+    - `パンプキン` is katakana word meaning `Pumpkin`, `ソドム` means `Sodom`
+- 773 `スモウ・ザ・ミイラ` | `マミー・ザ・ハロウィン` -> **Sumo The Mummy** | **Mummy The Halloween**
+### Enemy Name
+- 698 `ダ・チョー老` -> **Z. Ost**
+    - This can't be translated. In the part of `ダ・チョ`, `ダチョウ` means `Ostrich`. `チョー` alone means `Super`. `老` means `Old`, combining these two, it  becomes `Elder`. In summary, it's pun using two words of Ostrich and Elder, also putting • in the middle, making it also sound like `Da Elder`, but this name is pun of Japanese, so it can't be translated into good name other than `Z. Ost`, following BCEN's naming format
+- 699 `生命の賢者Dr.ノーヴァ` -> **Sage of Life Dr. Nova**
+- 700 `イディ:Ne` -> **Idi: Ne**
+- 701 `ネコ給食当番` -> **School Lunch Cat**
 
 ---
+
+## Blast Attack in DPS Graph
+
+<div align="center">
+
+| <img src="./image/CL21/01.png"> |
+|:-------------------------------:|
+|   DPS graph with blast attack   |
+
+</div>
+
+Since 13.7, new ability called `Blast Attack` has been added. This ability, of course, will affect units' or enemies'
+actual DPS, so bot will consider this ability as well
 
 <div align="center">
 
