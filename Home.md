@@ -3,7 +3,7 @@
   <img src="https://user-images.githubusercontent.com/49793724/225477430-374964b7-7c6f-4760-a9f9-98ebe5ef9729.png" height=25% width=25%/>
 </p>
 
-Welcome to PackPack Discord Bot Wiki. This wiki will explain detailed information about commands, and how to setup the bot in your server.
+Welcome to PackPack Discord Bot Wiki. This wiki will explain detailed information about commands, and how to set up the bot in your server.
 
 ---
 
