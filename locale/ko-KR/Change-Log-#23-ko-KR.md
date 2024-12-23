@@ -48,6 +48,6 @@
 
 <div align="center">
 
-<[이전 체인지 로그](./Change-Log-%2322-ko-KR)>
+<[다음 체인지 로그](./Change-Log-%2324-ko-KR) | [이전 체인지 로그](./Change-Log-%2322-ko-KR)>
 
 </div>

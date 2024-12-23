@@ -22,7 +22,7 @@ Now bot has capability to search 14.0 data with any kind of supported language
 
 ## Battle Preset Information
 
-Since BC 14.0, new system called `Catclaw Championships` system has been added. Some of these stages contain fixed
+Since BC 14.0, new system called `Catclaw Championships` system has been added. Some of these stages contain a fixed
 lineup. But this also contains customized treasure, cannon upgrade status, base upgrade status. To display information
 of this as detailed as possible, bot will show button called `Fixed Lineup` if bot could find fixed lineup data in the
 stage like the picture below
@@ -49,6 +49,6 @@ If user clicks this button, bot will show detailed information of fixed lineup i
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2322)>
+<[Next Change Log](./Change-Log-%2324) | [Previous Change Log](./Change-Log-%2322)>
 
 </div>
