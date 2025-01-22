@@ -26,7 +26,7 @@ aren't official, and they can be changed to correct official name in the future.
 ### Unit Name
 #### New TF
 - 288 `アルティメットまどか` -> **Ultimate Madoka**
-- 289 `悪魔ほむら` -> **Witch Homura**
+- 289 `悪魔ほむら` -> **Devil Homura**
 - 440 `円環の理の使者なぎさ` -> **Messenger of Law of Cycles Nagisa**
 #### New Units
 - 778 `ネコまどか＆ほむら` | `魔法結社にゃんこ☆マギカ` -> **Madoka & Homura Cat** | **Magic Association Cats☆Magica**
