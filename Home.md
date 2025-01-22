@@ -13,4 +13,4 @@ PackPack is a Discord Bot that offers information about game called Battle Cats.
 
 ---
 
-## [Change Log](./Change-Log-%2325)
+## [Change Log](./Change-Log-%2326)

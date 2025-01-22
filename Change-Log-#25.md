@@ -42,6 +42,6 @@ allowing separated channels as well
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2323)>
+<[Next Change Log](./Change-Log-%2326) | [Previous Change Log](./Change-Log-%2323)>
 
 </div>
