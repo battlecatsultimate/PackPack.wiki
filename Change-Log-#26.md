@@ -1,10 +1,10 @@
-# Change Log #25
+# Change Log #26
 
 <div align="right">
 
 |             🌐 Language              |
 |:------------------------------------:|  
-| [🇰🇷 한국어](./Change-Log-%2325-ko-KR) |
+| [🇰🇷 한국어](./Change-Log-%2326-ko-KR) |
 
 </div>
 
