@@ -33,6 +33,13 @@ aren't official, and they can be changed to correct official name in the future.
 
 ---
 
+## Bug Fix
+
+- Fixed the problem that the bot didn't deploy newly detected event data to users
+- Fixed the problem that the bot parsed the version code incorrectly when it detected new BC version
+
+---
+
 <div align="center">
 
 <[Previous Change Log](./Change-Log-%2325)>
