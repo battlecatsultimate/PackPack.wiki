@@ -9,8 +9,10 @@ Welcome to PackPack Discord Bot Wiki. This wiki will explain detailed informatio
 
 # What is PackPack?
 
-PackPack is a Discord Bot that offers information about game called Battle Cats. For example, you can see unit's stat such as HP, Attack damage, etc. It also supports feature of viewing animation of unit or enemy, and generating image of them, and many other features!
+PackPack is a Discord Bot that offers information about game called Battle Cats. For example, you can see units' stat 
+such as HP, Attack damage, etc. It also supports feature of viewing animation of unit or enemy, and generating image of 
+them, and many other features!
 
 ---
 
-## [Change Log](./Change-Log-%2326)
+## [Change Log](./Change-Log-%2327)
