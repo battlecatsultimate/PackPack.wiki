@@ -22,6 +22,13 @@ Now 14.3 data can be searched with any supported languages. Also, there's newly 
 
 ---
 
+## Bug fix
+
+- Fixed the problem related with shakurel planet collaboration units
+- Fixed incorrect icon dimension for 14.3 enemies
+
+---
+
 <div align="center">
 
 <[Previous Change Log](./Change-Log-%2329)>
