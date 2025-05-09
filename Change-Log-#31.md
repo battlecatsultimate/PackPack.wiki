@@ -74,6 +74,6 @@ picture above, moderators can assign channel for event data post and new version
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2330)>
+<[Next Change Log](./Change-Log-%2331) | [Previous Change Log](./Change-Log-%2330)>
 
 </div>

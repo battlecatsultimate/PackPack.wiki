@@ -74,6 +74,6 @@
 
 <div align="center">
 
-<[이전 체인지 로그](./Change-Log-%2329-ko-KR)>
+<[다음 체인지 로그](./Change-Log-%2332-ko-KR) | [이전 체인지 로그](./Change-Log-%2330-ko-KR)>
 
 </div>
