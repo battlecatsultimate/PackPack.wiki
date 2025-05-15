@@ -65,6 +65,6 @@ Same for the case when moderators decided to ban whole custom prefix in the serv
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2331)>
+<[Next Change Log](./Change-Log-%2333) | [Previous Change Log](./Change-Log-%2331)>
 
 </div>
