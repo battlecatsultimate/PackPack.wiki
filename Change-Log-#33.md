@@ -57,6 +57,6 @@ aren't official, and they can be changed to correct official name in the future.
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2332)>
+<[Next Change Log](./Change-Log-%2334) | [Previous Change Log](./Change-Log-%2332)>
 
 </div>
