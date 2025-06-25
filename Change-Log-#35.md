@@ -39,9 +39,9 @@ Users can access advanced embed setting via `p!config` command
 
 </div>
 
-After clicking the button, bot will show you which embed type you want to adjust. Currently, there
-are 3 embed types : Unit, Enemy, and Stage. Each embed types contains different display settings. In
-the list of embed type, you can see which commands will be affected
+After clicking the button, bot will aks you to choose which embed type you want to adjust. 
+Currently, there are 3 embed types : Unit, Enemy, and Stage. Each embed types contains different 
+display settings. In the list of embed type, you can see which commands will be affected
 
 <div align="center">
 
@@ -53,7 +53,7 @@ Example of adjusting embed setting
 
 Above video shows how to adjust embed display setting with example of unit stat embed. As you can 
 see, the bot will show you example embed to you, so that you can easily figure out which config
-adjusts which part of embed. 
+adjusts which part of embed
 
 #### Unit
 
