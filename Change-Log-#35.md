@@ -41,13 +41,16 @@ Users can access advanced embed setting via `p!config` command
 
 After clicking the button, bot will show you which embed type you want to adjust. Currently, there
 are 3 embed types : Unit, Enemy, and Stage. Each embed types contains different display settings. In
-the list of the embed type, each embed types contains commands that will be affected
+the list of the embed type, each embed types conta
+
+
+ins commands that will be affected
 
 <div align="center">
 
-| ![Watch the video](./image/CL35/00.png)](https://raw.githubusercontent.com/wiki/battlecatsultimate/PackPack/image/CL35/00.mp4)  |
-|:----------------------------------:|
-| Example of adjusting embed setting |
+| https://github.com/user-attachments/assets/010c948d-61a7-4273-b51a-ae32c5792543 |
+| :---: |
+| Testing |
 
 </div>
 
