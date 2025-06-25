@@ -48,9 +48,7 @@ ins commands that will be affected
 
 <div align="center">
 
-| https://github.com/user-attachments/assets/010c948d-61a7-4273-b51a-ae32c5792543 |
-| :---: |
-| Testing |
+https://github.com/user-attachments/assets/010c948d-61a7-4273-b51a-ae32c5792543
 
 </div>
 
