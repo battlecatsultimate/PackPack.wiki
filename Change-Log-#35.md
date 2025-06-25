@@ -45,7 +45,7 @@ the list of the embed type, each embed types contains commands that will be affe
 
 <div align="center">
 
-| <video src="./image/CL35/00.mp4">  |
+| ![Watch the video](./image/CL35/00.png)](https://raw.githubusercontent.com/wiki/battlecatsultimate/PackPack/image/CL35/00.mp4)  |
 |:----------------------------------:|
 | Example of adjusting embed setting |
 
