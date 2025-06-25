@@ -42,6 +42,6 @@ Now 14.4 data can be searched with any supported languages. Also, there's newly 
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2333)>
+<[Next Change Log](./Change-Log-%2335) | [Previous Change Log](./Change-Log-%2333)>
 
 </div>

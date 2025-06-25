@@ -41,14 +41,13 @@ Users can access advanced embed setting via `p!config` command
 
 After clicking the button, bot will show you which embed type you want to adjust. Currently, there
 are 3 embed types : Unit, Enemy, and Stage. Each embed types contains different display settings. In
-the list of the embed type, each embed types conta
-
-
-ins commands that will be affected
+the list of embed type, you can see which commands will be affected
 
 <div align="center">
 
 https://github.com/user-attachments/assets/010c948d-61a7-4273-b51a-ae32c5792543
+
+Example of adjusting embed setting
 
 </div>
 
@@ -60,16 +59,66 @@ adjusts which part of embed.
 
 <div align="center">
 
-| <img src="./image/CL35/02.png"> |
+| <img src="./image/CL35/04.png"> |
 |:-------------------------------:|
 |     Unit embed setting menu     |
 
 </div>
 
+Unit embed has 3 extra information sections : Unit Description, Evolve Description, and Evolve Cost
+Image. Other stats are considered to be crucial for figuring out what this unit is, so users can't
+adjust display setting of rests of the embed
+
+#### Enemy
+
+<div align="center">
+
+| <img src="./image/CL35/02.png"> |
+|:-------------------------------:|
+|    Enemy embed setting menu     |
+
+</div>
+
+Currently enemy stat embed contains only 1 extra information, enemy description. Users can toggle
+it off to see stats of enemy only
+
+#### Stage
+
+<div align="center">
+
+| <img src="./image/CL35/03.png"> |
+|:-------------------------------:|
+|    Stage embed setting menu     |
+
+</div>
+
+Stage embed has 4 extra information : Miscellaneous Information, Extra Stage Information, Material
+Drop Information, and Reward/Score Drop Information. Every extra information can technically be 
+useful to users. But embed still can get lengthy depending on situation, so I separated them
+individually
+
+### Server Config
+
+<div align="center">
+
+| <img src="./image/CL35/05.png">  |
+|:--------------------------------:|
+| Advanced embed setting in `p!sc` |
+
+</div>
+
+Since each server also can have its own config, `p!sc` also got advanced embed setting button.
+Moderators can access this feature in `Command Setting` section
+
+For users or servers who have turned on `Extra Info` flag in `p!config`/`p!sc`, since `-e` or
+`-extra` flag has been removed, this config has been removed together. Instead, all display settings
+in advanced embed setting will be turned on to keep the effects of `Extra Info` config. Users and
+servers still can adjust display setting dynamically
+
 ---
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2333)>
+<[Previous Change Log](./Change-Log-%2334)>
 
 </div>
