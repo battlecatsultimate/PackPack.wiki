@@ -113,6 +113,6 @@ https://github.com/user-attachments/assets/010c948d-61a7-4273-b51a-ae32c5792543
 
 <div align="center">
 
-<[이전 체인지 로그](./Change-Log-%2334-ko-KR)>
+<[다음 체인지 로그](./Change-Log-%2336-ko-KR) | [이전 체인지 로그](./Change-Log-%2334-ko-KR)>
 
 </div>

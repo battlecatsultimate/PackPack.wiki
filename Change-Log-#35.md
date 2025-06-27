@@ -119,6 +119,6 @@ servers still can adjust display setting dynamically
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2334)>
+<[Next Change Log](./Change-Log-%2336) | [Previous Change Log](./Change-Log-%2334)>
 
 </div>
