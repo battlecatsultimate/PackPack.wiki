@@ -66,7 +66,7 @@ allow users to switch units' forms, stages, and so on
 
 <div align="center">
 
-
+https://github.com/user-attachments/assets/7b7d97ae-bdfd-4b17-9ce0-d120e9e87331
 
 Example of unit embed switching
 
@@ -90,7 +90,7 @@ get faster
 
 <div align="center">
 
-
+https://github.com/user-attachments/assets/b2b8ed59-7be4-4e75-ad16-65ed1d9b756b
 
 Example of enemy embed switching
 
@@ -108,7 +108,7 @@ DPS graph of it
 
 <div align="center">
 
-
+https://github.com/user-attachments/assets/43b92468-9709-4fde-bf19-79523dcb2622
 
 Example of stage embed switching
 
