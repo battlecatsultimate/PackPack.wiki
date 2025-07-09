@@ -143,6 +143,6 @@ cache for very niche situation (Media won't be likely reused, thus there's no po
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2335)>
+<[Next Change Log](./Change-Log-%2337) | [Previous Change Log](./Change-Log-%2335)>
 
 </div>
