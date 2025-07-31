@@ -1,6 +1,6 @@
 # Change Log #37
 
-<div align="right">
+<div style="text-align:center">
 
 |             🌐 Language              |
 |:------------------------------------:|  
@@ -10,13 +10,13 @@
 
 ## 14.5 Data
 
-<div align="center">
+<p align="center">
 
 | <img src="./image/CL37/00.png"> |
 |:-------------------------------:|
 |        14.5 data example        |
 
-</div>
+</p>
 
 For now, only unit names and enemy names are translated into temporary names. **Keep in mind that these translated names
 aren't official, and they can be changed to correct official name in the future.**
@@ -56,6 +56,6 @@ aren't official, and they can be changed to correct official name in the future.
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2336)>
+<[Next Change Log](./Change-Log-%2338) | [Previous Change Log](./Change-Log-%2336)>
 
 </div>
