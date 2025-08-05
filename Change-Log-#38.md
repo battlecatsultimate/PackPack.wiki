@@ -24,6 +24,6 @@ Now 14.5 data can be searched with any supported languages
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2337)>
+<[Next Change Log](./Change-Log-%2339) | [Previous Change Log](./Change-Log-%2337)>
 
 </div>
