@@ -53,6 +53,6 @@ Users can make the bot display this information in `p!config`
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2340)>
+<[Next Change Log](./Change-Log-%2343) | [Previous Change Log](./Change-Log-%2340)>
 
 </div>
