@@ -60,6 +60,6 @@ Now 15.1 data can be searched with any supported languages
 
 <div align="center">
 
-<[Previous Change Log](./Change-Log-%2342)>
+<[Next Change Log](./Change-Log-%2344) | [Previous Change Log](./Change-Log-%2342)>
 
 </div>
